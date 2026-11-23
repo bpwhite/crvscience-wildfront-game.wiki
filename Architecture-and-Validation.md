@@ -12,6 +12,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
 - Preprint PDF: `Preprints/wildfront-hexagonal-ecological-tactics.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
